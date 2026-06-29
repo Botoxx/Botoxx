@@ -9,7 +9,7 @@ Available for remote contracts in the DACH market (DE/AT/CH). Specializing in:
 - AI/LLM infrastructure deployment and API cost control
 - CI/CD pipeline design and DevSecOps integration
 
-📍 Budapest, EU | 🌐 English | ⚡ CET timezone
+📍 Budapest, EU | 🌐 English | ⚡ CET timezone | 🔗 [cloudgeist.cloud](https://cloudgeist.cloud)
 
 ---
 
