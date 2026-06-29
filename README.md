@@ -1,4 +1,4 @@
-# Apex Lab
+# Botond Geiszt
 
 Senior DevOps & Cloud Engineer — AWS · Kubernetes · Terraform · FinOps · AI Infrastructure
 
